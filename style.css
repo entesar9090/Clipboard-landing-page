@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+:root{
+    /*Primary*/
+    --Green500: hsl(171, 66%, 44%);
+    --Blue100: hsl(233, 100%, 69%);
+
+    /* Neutral*/
+    --Gray700: hsl(210, 10%, 33%);
+    --Gray500: hsl(201, 11%, 66%);
+}
+
+body{
+        font-family: "Bai Jamjuree", sans-serif;
+        background-image: url("images/bg-header-desktop.png");
+        background-repeat: no-repeat;
+}
+
+h1{
+    font-size: x-large;
+    color: var(--Gray700);
+    margin: 15px 0;
+}
+
+p{
+    color: var(--Gray500);
+    margin-bottom: 20px;
+    
+}
+
+
+.contain{
+    display: flex;
+    place-content: center;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: auto;
+}
+
+#log .contain .text ,#ke .contain .text{
+    display: block;
+    margin: 100px auto;/*100px bottom is the space  of each section*/
+    text-align: center;
+}
+
+.text p{
+    margin-right:  320px;;
+    margin-left: 320px;
+}
+
+ button{
+    padding:10px 30px;
+    margin: auto 10px;;
+    border-radius:10cm;
+    color: white; 
+    margin-top: 30px;
+    box-shadow: 10px 10px 30px  gainsboro
+ }
+
+ .IOS{
+    background-color: var(--Green500);
+    
+    border: 2px solid var(--Green500);
+ }
+
+ .MAC{
+    background-color: var(--Blue100);
+    border: 2px solid var(--Blue100);
+
+ }
+ #ke .text h1{
+    margin-top: -90px;
+ }
+
+ #QU .contain .row{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-bottom: 50px;
+ }
+
+#QU .contain  .text p{
+    margin: auto;
+    margin-bottom: 60px;;
+ }
+
+ #QU .contain .row .colx {
+    margin-left: 60px;;
+    margin-top: 60px;
+    margin-right: 40px;;
+    margin-bottom: 100px;/* space between section*/
+ }
+
+ #AC .contain  .text,#SUP .contain .text,#CLIP .contain .text {
+    display: block;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    
+ }
+ #AC img{
+    margin-top: 50px;
+ }
+ 
+ #SUP
+ .row2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+    margin-bottom: 100px;
+ }
+ 
+    #SUP .row2 .c1 .tt{
+        text-align: center;
+        margin:30px 10px;
+
+ }
+  
+ #photo .row3{
+    display:inline-flex;
+    gap: 7rem;
+    text-align: center;
+    margin-bottom: 100px;
+ }
+
+ #CLIP .text{
+    margin-bottom: 100px;;
+ }
+
+ footer  {
+    width: 100%;
+
+    
+    background-color:aliceblue;
+
+
+
+ }
+ #FOOTER .logoCOL img{
+    width: 60px;
+    margin-top: 6px;
+ }
+  .rowF {
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    
+    margin-top: 30px;;
+
+
+ }
+ #FOOTER .row22 {
+    display: flex;
+    gap: 5rem;
+    margin-left: -180px;;
+    margin-top: 6px;
+ }
+
+ #FOOTER a{
+    color:var(--Gray700);
+ }
+
+ .row33{
+    display: flex;
+    gap: 1.5rem;
+    margin-left: 260px;;
+    margin-top: 20px;;
+ }
+ button:hover{
+    cursor:pointer;
+ }
+
+ .QW{
+    margin-top: 30px;;
+    text-align: center;
+ }
+ 
+hr{
+    display: none;
+}
+ @media (max-width:600px) {
+
+    main{
+        width: 500px;
+        margin: 0 -80px;
+        
+    }
+
+    .text h1{
+        margin: 20px 120px;
+    }
+
+    .text p{
+        margin: 20px 100px;
+        margin-bottom: 40px;
+    }
+     
+    .IOS,.MAC{
+        display: block;
+        width: 300px;
+        margin: 10px 100px;
+    }
+    #QU img ,#AC img{
+        width:320px;
+    }
+     .row .col,.roe .col3  {
+        
+        display: block;
+
+    }
+    #QU .contain .row{
+        display:block;
+        
+        text-align: center;
+        width: 500px;
+    
+    }
+    #QU
+    .colx    .text p ,.colx .text h1{
+        margin: 20px 50px;
+    }
+    /*
+    #QU
+    .col img{
+        margin-left: 2px;
+    
+    }
+        */
+    
+       #AC .contain .text p{
+        margin: auto 100px;
+
+       }
+    
+    #photo 
+    .row3 {
+        display: inline-block;
+    }
+    .row3 img{
+        margin-block-end: 40px;
+    }
+    #SUP .row2{
+        display: block;
+        margin: 50px 130px;
+    }
+    #FOOTER .rowF {
+        display:inline-block;
+        width: 500px;
+
+    }
+    #FOOTER .row22  {
+        display: block;
+        margin-top: 20px;
+        text-align: center;
+    }
+    #FOOTER .logoCOL{
+        text-align: center;
+        margin-left: -176px;
+        margin-bottom: 40px;
+
+    }
+    .rowF .row33 img {
+
+        margin-top: 20px;;    
+        margin-left: -160px;
+     
+        
+    }
+    .rowF
+    .row33 .ii ,.ii2,.ii3{
+        
+        margin-right: 30px;
+        
+
+
+    }
+    #FOOTER .QW{
+        margin:20px 70px;
+        margin-left: -30px;;
+        font-size: small;
+    
+
+    }
+    hr{
+        display: flex;
+        margin-top: 20px;;
+    }
+ }
+
+
+
+
+
+
+
